@@ -1,5 +1,12 @@
 # Book Recommender System using Collaborative Filtering
 
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Recommender System](https://img.shields.io/badge/Recommender%20System-Collaborative%20Filtering-purple)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Cosine%20Similarity-green)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-Used-orange)
+![Status](https://img.shields.io/badge/Status-Completed-success)
+
+
 This project implements a **Book Recommender System based on Collaborative Filtering (CF)**.  
 Instead of relying on genres, descriptions, or predefined labels, the system learns from **user–book interaction patterns** to generate recommendations.
 
